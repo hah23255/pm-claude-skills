@@ -851,12 +851,12 @@
  },
  {
   "d": "2026-12-14",
-  "runs": 307,
+  "runs": 308,
   "stars": 10,
   "npmWeek": 17957,
-  "npmToolsWeek": 467,
-  "npmSpecWeek": 28,
+  "npmToolsWeek": 471,
+  "npmSpecWeek": 30,
   "pypiMonth": 892,
-  "skillPings": 550
+  "skillPings": 551
  }
 ]
