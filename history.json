@@ -1028,5 +1028,15 @@
   "npmSpecWeek": 23,
   "pypiMonth": 1931,
   "skillPings": 695
+ },
+ {
+  "d": "2027-01-01",
+  "runs": 367,
+  "stars": 10,
+  "npmWeek": 14620,
+  "npmToolsWeek": 555,
+  "npmSpecWeek": 18,
+  "pypiMonth": 1940,
+  "skillPings": 702
  }
 ]
